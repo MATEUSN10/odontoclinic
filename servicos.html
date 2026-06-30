@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - Odontoclinic</title>
+
+    <link rel="stylesheet" href="CSS/estilo.css">
+</head>
+
+<body>
+
+<div class="WRAPPER">
+
+    
+    <!-- LOGO -->
+    
+
+    <div class="boxLOGO">
+        <img src="IMAGENS/LOGO.png"
+             class="tamanhoLogo"
+             alt="Logo Odontoclinic">
+    </div>
+
+    
+    <!-- MENU -->
+    
+
+    <div class="boxMENU">
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="odonto.html">Odontoclinic</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    
+    <!-- MENU LATERAL -->
+    
+
+    <div class="boxLateralServico">
+
+        <div class="boxBotao" onclick="trocarServico('implantes')">
+            Implantes
+        </div>
+
+        <div class="boxBotao" onclick="trocarServico('invisalign')">
+            Invisalign
+        </div>
+
+        <div class="boxBotao" onclick="trocarServico('clareamento')">
+            Clareamento
+        </div>
+
+        <div class="boxBotao" onclick="trocarServico('siso')">
+            Dente do Siso
+        </div>
+
+        <div class="boxBotao" onclick="trocarServico('pediatria')">
+            Odontopediatria
+        </div>
+
+        <div class="boxBotao" onclick="trocarServico('cirurgia')">
+            Cirurgia Oral
+        </div>
+
+    </div>
+
+    
+    <!-- IMAGEM DO SERVIÇO -->
+    
+
+    <div class="boxImgServico">
+
+        <img
+            id="imagemServico"
+            class="imgServico"
+            src="IMAGENS/IMPLANTE.jpg"
+            alt="Implantes Dentários">
+
+    </div>
+
+    
+    <!-- TEXTO DO SERVIÇO -->
+   
+
+    <div class="boxInfoServico">
+
+        <h1 id="tituloServico">
+            Implantes Dentários
+        </h1>
+
+        <p id="textoServico">
+            Os implantes dentários substituem dentes perdidos com segurança,
+            devolvendo a mastigação, a estética do sorriso e a qualidade de
+            vida. O tratamento utiliza pinos de titânio integrados ao osso,
+            oferecendo conforto, estabilidade e um resultado muito semelhante
+            ao de um dente natural.
+        </p>
+
+    </div>
+
+  
+    <!-- REDES SOCIAIS -->
+    
+
+    <div class="boxREDES">
+        <img src="IMAGENS/redes.png"
+             class="tamanhoRedes"
+             alt="Redes Sociais">
+    </div>
+
+   
+    <!-- RODAPÉ -->
+   
+
+    <div class="boxRODAPE">
+        Todos os direitos reservados - 2026 ©
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+
+
+<script>
+
+function trocarServico(servico){
+
+    var imagem = document.getElementById("imagemServico");
+    var titulo = document.getElementById("tituloServico");
+    var texto  = document.getElementById("textoServico");
+
+    if(servico=="implantes"){
+
+        imagem.src="IMAGENS/IMPLANTE.jpg";
+        titulo.innerHTML="Implantes Dentários";
+
+        texto.innerHTML="Os implantes dentários substituem dentes perdidos com segurança, devolvendo a mastigação, a estética do sorriso e a qualidade de vida. O tratamento utiliza pinos de titânio integrados ao osso, oferecendo conforto, estabilidade e um resultado muito semelhante ao de um dente natural.";
+
+    }
+
+    else if(servico=="invisalign"){
+
+        imagem.src="IMAGENS/INVISALIGN.webp";
+        titulo.innerHTML="Invisalign";
+
+        texto.innerHTML="O Invisalign é um tratamento ortodôntico realizado com alinhadores transparentes e removíveis. Corrige o posicionamento dos dentes de forma discreta, confortável e sem a necessidade de aparelhos metálicos.";
+
+    }
+
+    else if(servico=="clareamento"){
+
+        imagem.src="IMAGENS/CLAREAMENTO.jpg";
+        titulo.innerHTML="Clareamento Dental";
+
+        texto.innerHTML="O clareamento dental elimina manchas e pigmentações causadas por alimentos, bebidas e pelo tempo, deixando os dentes mais claros e proporcionando um sorriso mais bonito e saudável.";
+
+    }
+
+    else if(servico=="siso"){
+
+        imagem.src="IMAGENS/SISO.jpg";
+        titulo.innerHTML="Extração do Dente do Siso";
+
+        texto.innerHTML="A remoção do dente do siso é indicada quando há dor, inflamação, falta de espaço ou risco de desalinhamento dos demais dentes. O procedimento é realizado com segurança e conforto.";
+
+    }
+
+    else if(servico=="pediatria"){
+
+        imagem.src="IMAGENS/ODONTOPEDIATRIA.jfif";
+        titulo.innerHTML="Odontopediatria";
+
+        texto.innerHTML="A odontopediatria é especializada no atendimento de bebês, crianças e adolescentes, promovendo prevenção, educação em saúde bucal e tratamentos adaptados para cada fase do desenvolvimento.";
+
+    }
+
+    else if(servico=="cirurgia"){
+
+        imagem.src="IMAGENS/CIRURGIA ORAL.webp";
+        titulo.innerHTML="Cirurgia Oral";
+
+        texto.innerHTML="A cirurgia oral engloba procedimentos como remoção de dentes inclusos, biópsias, correções ósseas e outros tratamentos realizados com técnicas modernas para garantir segurança e recuperação rápida.";
+
+    }
+
+}
+
+/* Carrega Implantes como padrão */
+
+window.onload = function(){
+
+    trocarServico("implantes");
+
+}
+
+</script>
+
+</body>
+</html>
+</script>
+
+</body>
+
+</html>
+</body>
+
+</html>
